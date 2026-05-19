@@ -1,0 +1,40 @@
+# Sistema de Gerenciamento de Biblioteca
+
+Este é um sistema de console desenvolvido em JavaScript para gerenciar o cadastro de livros, empréstimos, devoluções e relatórios de uma biblioteca. O projeto foi construído aplicando os conceitos de **Orientação a Objetos (POO)**.
+
+## 🚀 Funcionalidades
+
+- **Menu Interativo**: Navegação por opções diretamente no console.
+- **Cadastro de Livros**: Inclusão de novos títulos no acervo da biblioteca.
+- **Registro de Empréstimos**: Permite associar um livro a um usuário, validando se o item já não está ocupado.
+- **Registro de Devoluções**: Libera o livro para novos empréstimos.
+- **Relatório de Empréstimos**: Exibe uma lista de quais livros estão indisponíveis no momento.
+- **Status Geral**: Ao encerrar o programa, o sistema exibe o estado atual (Disponível/Emprestado) de todo o acervo.
+
+## 🏗️ Estrutura de Classes (POO)
+
+O sistema foi modelado utilizando três classes principais:
+
+1. **`Livro`**: Representa a unidade do livro, contendo atributos como título, autor e o status atual de disponibilidade.
+2. **`Usuario`**: Representa a pessoa que pegará os livros emprestados (ex: nome, ID).
+3. **`Biblioteca`**: Responsável pelo motor do sistema. Gerencia o acervo (vetor de livros), a lista de usuários e executa a lógica de negócio dos métodos de empréstimo, devolução e relatórios.
+
+## 🛠️ Pré-requisitos
+
+Para rodar o projeto, você precisará ter instalado em sua máquina:
+* [Node.js](https://nodejs.org) (Versão LTS recomendada)
+
+## 💻 Como Executar o Projeto
+
+1. Certifique-se de estar na pasta raiz do projeto.
+2. Caso tenha utilizado alguma biblioteca externa para capturar a entrada do teclado no console (como `readline-sync`), instale as dependências:
+   ```bash
+   npm install
+   ```
+3. Execute o arquivo principal do projeto (ex: `index.js` ou `app.js`):
+   ```bash
+   node index.js
+   ```
+
+---
+Desenvolvido como projeto prático acadêmico.
